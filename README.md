@@ -142,4 +142,4 @@ Depois escaneie o QR code de novo no Expo Go.
 
 ## Licença
 
-Uso privado / educacional (trabalho FIAP).
+Código sob a licença [MIT](LICENSE). Trabalho da pós-graduação da FIAP.
